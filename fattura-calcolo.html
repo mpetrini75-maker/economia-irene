@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economia aziendale - Come si calcola la fattura</title>
+<link rel="manifest" href="manifest.json">
+<script src="alert.js"></script>
+<meta name="theme-color" content="#FAF6EE">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Economia di Irene">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  table{width:100%;border-collapse:collapse;margin:10px 0;}
+  td,th{padding:7px 9px;border-bottom:1px solid #eee;text-align:left;vertical-align:top;}
+  td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;}
+  tr.tot td{font-weight:bold;border-top:2px solid var(--accent);}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="backbtn" href="index.html">← Indice</a>
+  <h1>🧮 Come si calcola la fattura</h1>
+  <p class="sub">Libro Azienda passo passo 1, pagine 150 e 162-165 · dall'importo al totale fattura</p>
+
+  <div class="card">
+    <h2>🪜 1. I 5 passi del calcolo</h2>
+    <ol>
+      <li><b>Importi</b>: quantità × prezzo unitario, per ogni merce. Poi li sommi.</li>
+      <li>Togli gli <b>sconti incondizionati</b>.</li>
+      <li>Quello che resta è la <b>base imponibile</b>.</li>
+      <li><b>IVA</b> = base imponibile × aliquota.</li>
+      <li><b>Totale fattura</b> = base imponibile + IVA.</li>
+    </ol>
+    <div class="tip">🎨 Ripeti a voce: <b>importi · sconti · imponibile · IVA · totale</b>. Usa pure la <b>calcolatrice</b>.</div>
+  </div>
+
+  <div class="card">
+    <h2>📊 2. Le aliquote IVA</h2>
+    <table>
+      <tr><th>Aliquota</th><th>Su che cosa</th></tr>
+      <tr><td><b>4%</b></td><td>beni di prima necessità: pane, pasta, latte, libri</td></tr>
+      <tr><td><b>5%</b></td><td>alcune erbe aromatiche, come basilico e rosmarino</td></tr>
+      <tr><td><b>10%</b></td><td>carne, pesce, uova, alberghi e ristoranti</td></tr>
+      <tr><td><b>22%</b></td><td>tutto il resto: vestiti, computer, carburante</td></tr>
+    </table>
+    <p>Se l'IVA ha tanti decimali si arrotonda ai <b>centesimi</b>.</p>
+  </div>
+
+  <div class="card">
+    <h2>✏️ 3. Esempio con uno sconto</h2>
+    <p>Una cartoleria compra <b>30 quaderni a 4 €</b> e <b>10 astucci a 8 €</b>. Sconto incondizionato <b>10%</b>, IVA <b>22%</b>.</p>
+    <table>
+      <tr><td>30 quaderni × 4 €</td><td class="n">120,00</td></tr>
+      <tr><td>10 astucci × 8 €</td><td class="n">80,00</td></tr>
+      <tr><td>somma degli importi</td><td class="n">200,00</td></tr>
+      <tr><td>sconto 10% di 200</td><td class="n">− 20,00</td></tr>
+      <tr><td><b>base imponibile</b></td><td class="n"><b>180,00</b></td></tr>
+      <tr><td>IVA 22% di 180</td><td class="n">39,60</td></tr>
+      <tr class="tot"><td>TOTALE FATTURA</td><td class="n">219,60</td></tr>
+    </table>
+    <div class="warn">⚠️ <b>Errore tipico:</b> calcolare l'IVA <b>prima</b> di togliere lo sconto. L'IVA si calcola sempre sulla base imponibile, cioè <b>dopo</b> lo sconto.</div>
+  </div>
+
+  <div class="card">
+    <h2>➕ 4. Due sconti di fila</h2>
+    <p>A volte gli sconti sono due, per esempio <b>20% + 5%</b>. Il secondo si calcola su quello che resta dopo il primo.</p>
+    <table>
+      <tr><td>merce</td><td class="n">1.000,00</td></tr>
+      <tr><td>sconto 20% di 1.000</td><td class="n">− 200,00</td></tr>
+      <tr><td>resta</td><td class="n">800,00</td></tr>
+      <tr><td>sconto 5% di 800</td><td class="n">− 40,00</td></tr>
+      <tr><td><b>base imponibile</b></td><td class="n"><b>760,00</b></td></tr>
+      <tr><td>IVA 22% di 760</td><td class="n">167,20</td></tr>
+      <tr class="tot"><td>TOTALE FATTURA</td><td class="n">927,20</td></tr>
+    </table>
+    <div class="tip">🎨 <b>Attenzione:</b> 20% + 5% <b>non</b> fa 25%. Lo sconto vero è di 240 €, cioè il 24%.</div>
+  </div>
+
+  <div class="card">
+    <h2>💶 5. Sconti incondizionati e condizionati</h2>
+    <table>
+      <tr><th>Incondizionati</th><th>Condizionati</th></tr>
+      <tr><td>decisi nel contratto, valgono sempre<br>per quantità, promozione, distribuzione<br><b>si scrivono in fattura</b> e si tolgono <b>prima</b> dell'IVA</td>
+          <td>valgono solo <b>se</b> succede una cosa<br>il più comune è lo <b>sconto cassa</b>: se paghi subito<br><b>non</b> si scrivono in fattura: si tolgono dal totale quando si paga</td></tr>
+    </table>
+    <div class="parola">💡 <b>Esempio:</b> totale fattura 927,20 € con sconto cassa 1% se paghi subito → 927,20 − 9,27 = <b>917,93 €</b>.</div>
+  </div>
+
+  <div class="card">
+    <h2>📦 6. In più: cosa entra nella base imponibile</h2>
+    <p>Questa parte guardala se la prof l'ha spiegata.</p>
+    <ul>
+      <li><b>entrano</b> nella base imponibile: il prezzo meno gli sconti, il trasporto fatto <b>dal venditore</b> col suo mezzo, l'imballaggio;</li>
+      <li><b>non entrano</b> (si aggiungono dopo l'IVA, nel totale): gli <b>interessi</b> per pagare più tardi, le spese <b>documentate</b> pagate per conto del cliente, le <b>cauzioni</b> per gli imballaggi da restituire.</li>
+    </ul>
+  </div>
+
+  <div class="card" data-no-voce>
+    <h2>🗺️ Mappa da tenere in mente</h2>
+    <pre>  quantita' x prezzo = IMPORTI  (poi somma)
+  - sconti INCONDIZIONATI
+  = BASE IMPONIBILE
+  + IVA (4% · 5% · 10% · 22% della base)
+  = TOTALE FATTURA
+
+  20% + 5% non e' 25%: il secondo sconto
+  si fa su quello che resta
+
+  sconto CASSA (condizionato) -> NON in fattura,
+  si toglie dal totale solo se paghi subito</pre>
+  </div>
+
+  <div class="card">
+    <h2>✅ Prova tu (con la calcolatrice)</h2>
+    <p>1. 50 penne a 2 €, IVA 22%, nessuno sconto. Base imponibile, IVA e totale?<br>
+       2. Merce per 400 €, sconto 25%, IVA 10%. Totale fattura?<br>
+       3. Libri per 500 €, IVA 4%. Quanto è l'IVA?<br>
+       4. Merce per 1.000 €, sconto 10% + 10%, IVA 22%. Base imponibile e totale?<br>
+       5. L'IVA si calcola prima o dopo gli sconti incondizionati?</p>
+    <button class="solbtn" onclick="toggleSol('sol1', this)">🔑 Mostra soluzioni</button>
+    <div class="sol" id="sol1">
+      <div class="tip-green">1. imponibile 100 €, IVA 22 €, totale 122 € · 2. 400 − 100 = 300; IVA 30; totale 330 € · 3. 500 × 4% = 20 € · 4. 1.000 − 100 = 900; 900 − 90 = 810 di imponibile; IVA 178,20; totale 988,20 € · 5. dopo: si calcola sulla base imponibile</div>
+    </div>
+  </div>
+
+  <footer>← <a href="fattura-documenti.html">I documenti e la fattura</a> · <a href="index.html">Indice</a></footer>
+</div>
+<script src="app.js"></script>
+<script>
+  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('./service-worker.js'); }
+</script>
+</body>
+</html>
