@@ -39,7 +39,7 @@
   .barra div{background:var(--accent);height:100%;width:0;transition:width .3s ease;}
   .frasi{background:var(--accent-soft);border-radius:12px;padding:10px 14px;margin:8px 0;line-height:1.9;}
   table{border-collapse:collapse;width:100%;margin:8px 0;font-size:0.98rem;}
-  td,th{border:1px solid #e6dccb;padding:6px 8px;text-align:left;vertical-align:top;}
+  td,th{border:1px solid #e6dccb;padding:5px 5px;word-break:break-word;font-size:0.9rem;text-align:left;vertical-align:top;}
   th{background:var(--accent-soft);color:var(--accent);}
   details{background:var(--giallo-soft);border-radius:12px;padding:10px 14px;margin:8px 0;}
   summary{font-weight:bold;cursor:pointer;}
@@ -97,11 +97,11 @@
     <table>
       <tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
       <tr><td>1</td><td><b>Descrizione</b></td><td><b>Quantità</b></td><td><b>Prezzo</b></td><td><b>Importo</b></td></tr>
-      <tr><td>2</td><td>Quaderni</td><td>3</td><td>2,50</td><td>=B2*C2 → 7,50</td></tr>
-      <tr><td>3</td><td>Penne</td><td>2</td><td>1,20</td><td>=B3*C3 → 2,40</td></tr>
-      <tr><td>4</td><td colspan="3"><b>Imponibile</b></td><td>=SOMMA(D2:D3) → 9,90</td></tr>
-      <tr><td>5</td><td colspan="3"><b>IVA 22 %</b></td><td>=D4*22% → 2,18</td></tr>
-      <tr><td>6</td><td colspan="3"><b>Totale fattura</b></td><td>=D4+D5 → 12,08</td></tr>
+      <tr><td>2</td><td>Quaderni</td><td>3</td><td>2,50</td><td>=B2*C2<br>→ 7,50</td></tr>
+      <tr><td>3</td><td>Penne</td><td>2</td><td>1,20</td><td>=B3*C3<br>→ 2,40</td></tr>
+      <tr><td>4</td><td colspan="3"><b>Imponibile</b></td><td>=SOMMA(D2:D3)<br>→ 9,90</td></tr>
+      <tr><td>5</td><td colspan="3"><b>IVA 22 %</b></td><td>=D4*22%<br>→ 2,18</td></tr>
+      <tr><td>6</td><td colspan="3"><b>Totale fattura</b></td><td>=D4+D5<br>→ 12,08</td></tr>
     </table>
     <div class="tip">💡 <b>Imponibile</b> = il prezzo senza IVA. <b>Totale</b> = imponibile + IVA. Le parole della fattura le hai già studiate in economia aziendale.</div>
     <details><summary>🎤 Come si calcola l'importo di una riga?</summary>
