@@ -1,4 +1,4 @@
-const CACHE = 'economia-irene-v1';
+const CACHE = 'economia-irene-v2';
 
 const ASSETS = [
   './',
@@ -10,6 +10,7 @@ const ASSETS = [
   './icon-192.png',
   './icon-512.png',
   './index.html',
+  './piano-informatica.html',
   './manifest.json',
   './piano-economia.html',
   './style.css',
