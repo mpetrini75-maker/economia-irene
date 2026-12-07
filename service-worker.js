@@ -1,6 +1,8 @@
-const CACHE = 'economia-irene-v2';
+const CACHE = 'economia-irene-v3';
 
 const ASSETS = [
+  './documento-commerciale.html',
+  './piano-economia-11dic.html',
   './',
   './alert.js',
   './app.js',
